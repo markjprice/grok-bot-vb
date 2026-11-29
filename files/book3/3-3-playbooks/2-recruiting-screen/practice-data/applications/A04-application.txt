@@ -1,0 +1,17 @@
+APPLICATION A04
+Part-time baker, weekend mornings
+Practice data for Grok Bot Visual Bible, Chapter 3.3. A fictional applicant.
+
+From: Mei Chen
+Received: Wed, Jan 6, 2027
+
+Dear Ms. Adebayo,
+
+I worked for three years as a pastry cook at Lantern Bistro, a restaurant in the Short North, until it closed in 2023. Since then I've been caring for a family member full time, and I'm now ready to return to work.
+
+I'm available every Friday and Saturday from 5:00 AM to 11:00 AM. I have a current Ohio food handler certificate. I can lift and carry 50 lb.
+
+I've attached my resume.
+
+Kind regards,
+Mei Chen

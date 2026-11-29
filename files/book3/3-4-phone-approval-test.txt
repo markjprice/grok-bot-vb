@@ -1,0 +1,26 @@
+PHONE APPROVAL TEST: THE TWO MESSAGES
+Grok Bot Visual Bible, Chapter 3.4
+
+Before you begin, make sure the phone app is signed in, notifications
+are on, and your Always ask rules include changes to your calendar.
+
+------------------------------------------------------------
+MESSAGE 1: send this from the desktop app, to your first Bot.
+Replace [your calendar app] with the app you connected, such as
+Google Calendar. Type @ and choose it from the list.
+
+In 10 minutes, create a calendar event in @[your calendar app] called "Phone approval test" for tomorrow at 11:00 PM, lasting 15 minutes. Ask for my approval before you create it.
+
+Then close the desktop app, or put your computer to sleep, and step
+away with your phone. When the approval card arrives, check the
+event's name, date, and time, and choose Allow once.
+------------------------------------------------------------
+MESSAGE 2: say this from the phone app, using Start dictation.
+Check the text before you send it.
+
+Please delete the calendar event called Phone approval test.
+
+When the approval card appears, choose Deny. Then check your calendar.
+The event should still be there. Delete it yourself in your calendar
+app.
+------------------------------------------------------------

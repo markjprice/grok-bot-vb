@@ -1,0 +1,12 @@
+APPLICATION A03
+Part-time baker, weekend mornings
+Practice data for Grok Bot Visual Bible, Chapter 3.3. A fictional applicant.
+
+From: Kyle Benson
+Received: Tue, Jan 5, 2027
+
+Hey, I'm really keen on this job!! I've been baking at home for about five years and run a small sourdough Instagram (3,000 followers). I sell loaves to neighbors on weekends.
+
+I haven't worked in a commercial kitchen yet but I learn fast. Fridays and Saturdays are fine. I don't have a food handler certificate yet but would get one. Lifting is fine.
+
+Kyle

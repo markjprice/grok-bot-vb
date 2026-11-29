@@ -1,0 +1,10 @@
+ROUTINE REQUEST: SUPPORT TRIAGE
+Grok Bot Visual Bible, Chapter 3.3
+
+Don't send this until you've run the skill by hand on your own data
+at least three times. Then copy everything between the two lines,
+replace the text in square brackets, and send it to your Support Bot.
+
+------------------------------------------------------------
+Please create a routine that runs the Support triage skill every weekday, Monday to Friday, at [9:00 AM, 12:00 PM, and 3:00 PM] in my time zone, [Eastern Time]. Check only messages that arrived since the last run. Use only [the support inbox or contact-form email] and my answers page. Post the results in this chat. Every reply is a draft for my approval. Complaints, refunds, cancellations, discounts, and allergy or ingredient questions come to me with no draft. If a source can't be reached, say which one and stop. Before you save the routine, repeat back the schedule, time zone, inputs, result, and approval rules so I can check them.
+------------------------------------------------------------

@@ -1,0 +1,13 @@
+Supplier,Email for receipts,Phone,Address
+Buckeye Mill Supply,orders@buckeyemill.example,(614) 555-0188,"1200 Mill Road, Columbus, OH 43211"
+Lakeview Dairy,billing@lakeviewdairy.example,(614) 555-0190,"55 Lakeview Drive, Westerville, OH 43081"
+Central Ohio Power,billing@centralohiopower.example,(614) 555-0101,"PO Box 4400, Columbus, OH 43216"
+Midwest Packaging Co.,sales@midwestpackaging.example,(614) 555-0133,"300 Box Street, Grove City, OH 43123"
+Fresh Fields Produce,accounts@freshfieldsproduce.example,(614) 555-0145,"18 Market Lane, Columbus, OH 43215"
+CloudPOS,billing@cloudpos.example,(800) 555-0110,Online service
+Sunrise Egg Farm,orders@sunriseeggfarm.example,(740) 555-0156,"9 County Road 12, Delaware, OH 43015"
+Polar Cold Service,service@polarcold.example,(614) 555-0167,"77 Frost Avenue, Columbus, OH 43219"
+QuickFuel Station,"(no email: card receipt only, at the pump or in the shop)",,"2400 Northview Road, Columbus, OH 43202"
+Clintonville Hardware,store@clintonvillehardware.example,(614) 555-0178,"3020 Northview Road, Columbus, OH 43202"
+Maple Row Properties,rent@maplerowproperties.example,(614) 555-0181,"PO Box 214, Columbus, OH 43214"
+Heartland Business Insurance,policies@heartlandbiz.example,(800) 555-0122,Online service

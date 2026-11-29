@@ -1,0 +1,15 @@
+ROUTINE REQUEST: SALES FOLLOW-UP
+Grok Bot Visual Bible, Chapter 3.3
+
+Don't send this until you've run the skill by hand on your own data
+at least three times. Then copy everything between the two lines,
+replace the text in square brackets, and send it to your Sales Bot.
+
+------------------------------------------------------------
+Please create two routines that run the Sales follow-up skill:
+
+1. New inquiries: every weekday, Monday to Friday, at [8:30 AM] in my time zone, [Eastern Time]. Check only new inquiries from the last 24 hours.
+2. Quote reminders: every Monday at [9:00 AM] in my time zone. Check only open quotes with no reply for seven days or more.
+
+Use only [the inbox address that receives inquiries], my good-fit description, my price list, and my open quotes spreadsheet. Post the results in this chat. Every reply and reminder is a draft for my approval. Never send anything, and never quote a price that isn't on my price list. If a source can't be reached, say which one and stop that part of the run. Before you save the routines, repeat back the schedule, time zone, inputs, result, and approval rules so I can check them.
+------------------------------------------------------------

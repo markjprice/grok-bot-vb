@@ -1,0 +1,17 @@
+APPLICATION A01
+Part-time baker, weekend mornings
+Practice data for Grok Bot Visual Bible, Chapter 3.3. A fictional applicant.
+
+From: Jamal Price
+Received: Mon, Jan 4, 2027
+
+Hi Funmi,
+
+I've been a baker at Riverside Hotel's pastry kitchen for two and a half years, mostly early shifts doing croissants, brioche, and dinner rolls for 300 covers. Before that I worked a year at a sandwich shop.
+
+I can do every Friday and Saturday, 5 to 11. I have an Ohio food handler certificate (renewed in March 2026). Lifting 50 lb bags is part of my job now.
+
+I could start on Friday, January 29.
+
+Thanks,
+Jamal

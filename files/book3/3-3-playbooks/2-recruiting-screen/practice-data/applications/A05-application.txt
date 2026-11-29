@@ -1,0 +1,14 @@
+APPLICATION A05
+Part-time baker, weekend mornings
+Practice data for Grok Bot Visual Bible, Chapter 3.3. A fictional applicant.
+
+From: Diego Alvarez
+Received: Thu, Jan 7, 2027
+
+Hi there,
+
+I've worked at Northgate Bakehouse for 18 months as a bread baker, mostly sandwich loaves and cookies. I have my food handler certificate and lifting isn't a problem.
+
+I can work Saturdays, 5 to 11, but not Fridays, because I have a class on Friday mornings until May.
+
+Diego

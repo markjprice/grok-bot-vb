@@ -1,0 +1,11 @@
+ROUTINE REQUEST: BOOKKEEPING PREPARATION
+Grok Bot Visual Bible, Chapter 3.3
+
+Don't send this until you've run the skill by hand on your own data
+at least three times. Then copy everything between the two lines,
+replace the text in square brackets, and send it to your Bookkeeping
+Bot.
+
+------------------------------------------------------------
+Please create a routine that runs the Bookkeeping preparation skill on the first working day of each month, at [10:00 AM] in my time zone, [Eastern Time], for the month before. First, ask me to attach that month's bank statement. Wait for it. Never sign in to my bank to get it. Use only the statement I attach, [the folder or inbox where receipts arrive], and my supplier contacts list. Post the results in this chat. Supplier reminders are drafts for my approval. Never send, pay, approve, or change anything. If I haven't attached a statement within [two hours], remind me once, then stop. Before you save the routine, repeat back the schedule, time zone, inputs, result, and approval rules so I can check them.
+------------------------------------------------------------

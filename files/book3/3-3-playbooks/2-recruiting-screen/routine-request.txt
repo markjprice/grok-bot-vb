@@ -1,0 +1,11 @@
+ROUTINE REQUEST: RECRUITING SCREEN
+Grok Bot Visual Bible, Chapter 3.3
+
+Don't send this until you've run the skill by hand on your own data
+at least three times. Then copy everything between the two lines,
+replace the text in square brackets, and send it to your Recruiting
+Bot.
+
+------------------------------------------------------------
+Please create a routine that runs the Recruiting screen skill once a day, at [7:30 PM] in my time zone, [Eastern Time], from today until the advert's closing date, [Sunday, January 17, 2027]. Check only applications that arrived since the last run. Use only the job advert and [the separate inbox or folder for applications]. Post the summary in this chat. Never contact, reject, rank, or recommend any applicant. If the applications can't be reached, say so and stop. After the closing date, pause the routine and remind me to remove your access to the applications. Before you save the routine, repeat back the schedule, time zone, end date, inputs, result, and approval rules so I can check them.
+------------------------------------------------------------

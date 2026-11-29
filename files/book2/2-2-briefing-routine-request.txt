@@ -1,0 +1,28 @@
+ROUTINE REQUEST: WEEKDAY MORNING BRIEFING
+Grok Bot Visual Bible, Chapter 2.2
+
+The message below has the six routine decisions filled in for Funmi
+Adebayo's bakery and catering business. Copy everything between the
+two lines, replace the text in square brackets with your own details,
+and send it to the Bot that owns your Morning briefing skill.
+
+The six decisions, for Funmi:
+1. The owning Bot:      Briefing (her first Bot)
+2. Schedule and zone:   Every weekday at 6:30 AM, Eastern Time
+3. The input:           The Morning briefing skill, her connected
+                        calendar, and public news
+4. The expected result: The briefing, posted in the Bot's chat
+5. Approval boundary:   Never send, accept, change, or delete anything
+6. A missing source:    Say which one, and carry on with the others
+
+------------------------------------------------------------
+Please create a routine that runs the Morning briefing skill every weekday, Monday to Friday, at [6:30 AM] in my time zone, [Eastern Time (America/New_York)]. Use my connected calendar and public news only. Post the briefing in this chat. If a source can't be reached, say which one and carry on with the others. Never send, accept, change, or delete anything. Before you save the routine, repeat back the schedule, time zone, inputs, result, and approval rules so I can check them.
+------------------------------------------------------------
+
+After the Bot repeats the details back, check:
+[ ] The days are Monday to Friday only.
+[ ] The time and time zone are right.
+[ ] The inputs are the Morning briefing skill, the calendar, and public news.
+[ ] The result goes to this chat.
+[ ] It says it will never send, accept, change, or delete anything.
+[ ] It says what it will do if a source can't be reached.

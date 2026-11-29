@@ -1,0 +1,251 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Grok Bot Visual Bible//Sample files//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Grok Bot test calendar
+X-WR-TIMEZONE:America/New_York
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:gbvb-1-5-weekly-00@grok-bot-vb.example
+DTSTAMP:20261129T120000Z
+DTSTART;TZID=America/New_York:20261130T080000
+DTEND;TZID=America/New_York:20261130T083000
+RRULE:FREQ=WEEKLY;COUNT=26
+SUMMARY:Call with Buckeye Mill Supply
+LOCATION:Phone
+DESCRIPTION:January price list. Ask about the 50 lb bag of bread flour. (6
+ 14) 555-0188 Fictional event for Grok Bot Visual Bible. Repeats weekly.
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:gbvb-1-5-weekly-01@grok-bot-vb.example
+DTSTAMP:20261129T120000Z
+DTSTART;TZID=America/New_York:20261130T100000
+DTEND;TZID=America/New_York:20261130T110000
+RRULE:FREQ=WEEKLY;COUNT=26
+SUMMARY:Catering tasting: Okafor-Hughes wedding
+LOCATION:Bakery front room
+DESCRIPTION:120 guests. Event date Saturday\, May 15\, 2027. Bring jollof 
+ rice\, small chops\, two cake samples. Fictional event for Grok Bot Visua
+ l Bible. Repeats weekly.
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:gbvb-1-5-weekly-02@grok-bot-vb.example
+DTSTAMP:20261129T120000Z
+DTSTART;TZID=America/New_York:20261130T133000
+DTEND;TZID=America/New_York:20261130T143000
+RRULE:FREQ=WEEKLY;COUNT=26
+SUMMARY:Delivery: Riverside Dental office lunch
+LOCATION:900 Riverside Way\, Suite 3 (fictional)
+DESCRIPTION:25 lunch platters. Outdoor drop-off at the side entrance. Fict
+ ional event for Grok Bot Visual Bible. Repeats weekly.
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:gbvb-1-5-weekly-03@grok-bot-vb.example
+DTSTAMP:20261129T120000Z
+DTSTART;TZID=America/New_York:20261130T160000
+DTEND;TZID=America/New_York:20261130T163000
+RRULE:FREQ=WEEKLY;COUNT=26
+SUMMARY:Quote due: Clintonville Arts Festival
+DESCRIPTION:Pastry boxes for 60 volunteers on Saturday\, January 23\, 2027
+ . Fictional event for Grok Bot Visual Bible. Repeats weekly.
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:gbvb-1-5-weekly-04@grok-bot-vb.example
+DTSTAMP:20261129T120000Z
+DTSTART;TZID=America/New_York:20261130T090000
+DTEND;TZID=America/New_York:20261130T110000
+RRULE:FREQ=WEEKLY;COUNT=26
+SUMMARY:Lakeview Dairy delivery window
+LOCATION:Bakery back door
+DESCRIPTION:Butter and cream. Check the invoice against the order. Fiction
+ al event for Grok Bot Visual Bible. Repeats weekly.
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:gbvb-1-5-weekly-05@grok-bot-vb.example
+DTSTAMP:20261129T120000Z
+DTSTART;TZID=America/New_York:20261130T120000
+DTEND;TZID=America/New_York:20261130T123000
+RRULE:FREQ=WEEKLY;COUNT=26
+SUMMARY:Staff check-in with Tobi and Grace
+LOCATION:Bakery kitchen
+DESCRIPTION:Valentine's Day pre-orders and the new weekend schedule. Ficti
+ onal event for Grok Bot Visual Bible. Repeats weekly.
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:gbvb-1-5-weekly-06@grok-bot-vb.example
+DTSTAMP:20261129T120000Z
+DTSTART;TZID=America/New_York:20261130T150000
+DTEND;TZID=America/New_York:20261130T154500
+RRULE:FREQ=WEEKLY;COUNT=26
+SUMMARY:Bookkeeping: send December receipts to Priya
+LOCATION:Office
+DESCRIPTION:Three receipts are still missing. Fictional event for Grok Bot
+  Visual Bible. Repeats weekly.
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:gbvb-1-5-weekly-07@grok-bot-vb.example
+DTSTAMP:20261129T120000Z
+DTSTART;TZID=America/New_York:20261201T090000
+DTEND;TZID=America/New_York:20261201T093000
+RRULE:FREQ=WEEKLY;COUNT=26
+SUMMARY:Order Valentine's Day cake boxes
+LOCATION:Office
+DESCRIPTION:Compare two packaging suppliers before ordering. Fictional eve
+ nt for Grok Bot Visual Bible. Repeats weekly.
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:gbvb-1-5-weekly-08@grok-bot-vb.example
+DTSTAMP:20261129T120000Z
+DTSTART;TZID=America/New_York:20261201T140000
+DTEND;TZID=America/New_York:20261201T150000
+RRULE:FREQ=WEEKLY;COUNT=26
+SUMMARY:Call with Priya (bookkeeper)
+LOCATION:Video call
+DESCRIPTION:December receipts and the three missing ones. Fictional event 
+ for Grok Bot Visual Bible. Repeats weekly.
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:gbvb-1-5-weekly-09@grok-bot-vb.example
+DTSTAMP:20261129T120000Z
+DTSTART;TZID=America/New_York:20261202T080000
+DTEND;TZID=America/New_York:20261202T100000
+RRULE:FREQ=WEEKLY;COUNT=26
+SUMMARY:Walk-in fridge service visit
+LOCATION:Bakery kitchen
+DESCRIPTION:Polar Cold Service. Clear the bottom shelf before they arrive.
+  Fictional event for Grok Bot Visual Bible. Repeats weekly.
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:gbvb-1-5-weekly-10@grok-bot-vb.example
+DTSTAMP:20261129T120000Z
+DTSTART;TZID=America/New_York:20261202T150000
+DTEND;TZID=America/New_York:20261202T160000
+RRULE:FREQ=WEEKLY;COUNT=26
+SUMMARY:Valentine's Day menu planning
+LOCATION:Bakery front room
+DESCRIPTION:With Grace. Cake flavors\, pre-order deadline\, and prices. Fi
+ ctional event for Grok Bot Visual Bible. Repeats weekly.
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:gbvb-1-5-weekly-11@grok-bot-vb.example
+DTSTAMP:20261129T120000Z
+DTSTART;TZID=America/New_York:20261203T100000
+DTEND;TZID=America/New_York:20261203T103000
+RRULE:FREQ=WEEKLY;COUNT=26
+SUMMARY:Interview: part-time baker applicant
+LOCATION:Bakery front room
+DESCRIPTION:Weekend shifts. Bring the job advert and the must-haves list. 
+ Fictional event for Grok Bot Visual Bible. Repeats weekly.
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:gbvb-1-5-weekly-12@grok-bot-vb.example
+DTSTAMP:20261129T120000Z
+DTSTART;TZID=America/New_York:20261203T120000
+DTEND;TZID=America/New_York:20261203T130000
+RRULE:FREQ=WEEKLY;COUNT=26
+SUMMARY:Lunch with Dana Novak
+LOCATION:Clintonville Cafe (fictional)
+DESCRIPTION:Catch-up. Fictional event for Grok Bot Visual Bible. Repeats w
+ eekly.
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:gbvb-1-5-weekly-13@grok-bot-vb.example
+DTSTAMP:20261129T120000Z
+DTSTART;TZID=America/New_York:20261203T150000
+DTEND;TZID=America/New_York:20261203T160000
+RRULE:FREQ=WEEKLY;COUNT=26
+SUMMARY:Catering inquiry call: Ohio Book Fair
+LOCATION:Phone
+DESCRIPTION:Breakfast pastry boxes for 200\, Saturday\, March 6\, 2027. Fi
+ ctional event for Grok Bot Visual Bible. Repeats weekly.
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:gbvb-1-5-weekly-14@grok-bot-vb.example
+DTSTAMP:20261129T120000Z
+DTSTART;TZID=America/New_York:20261204T070000
+DTEND;TZID=America/New_York:20261204T080000
+RRULE:FREQ=WEEKLY;COUNT=26
+SUMMARY:Farmers market setup
+LOCATION:Clintonville Winter Market (fictional)
+DESCRIPTION:Outdoor stall. Check the weather. Fictional event for Grok Bot
+  Visual Bible. Repeats weekly.
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:gbvb-1-5-weekly-15@grok-bot-vb.example
+DTSTAMP:20261129T120000Z
+DTSTART;TZID=America/New_York:20261204T130000
+DTEND;TZID=America/New_York:20261204T133000
+RRULE:FREQ=WEEKLY;COUNT=26
+SUMMARY:Staff check-in with Tobi and Grace
+LOCATION:Bakery kitchen
+DESCRIPTION:Weekend rota and the Saturday delivery. Fictional event for Gr
+ ok Bot Visual Bible. Repeats weekly.
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:gbvb-1-5-weekly-16@grok-bot-vb.example
+DTSTAMP:20261129T120000Z
+DTSTART;TZID=America/New_York:20261205T090000
+DTEND;TZID=America/New_York:20261205T120000
+RRULE:FREQ=WEEKLY;COUNT=26
+SUMMARY:Delivery: Thompson 40th birthday brunch
+LOCATION:Upper Arlington (fictional address)
+DESCRIPTION:Brunch platters for 30. Driver: Tobi. Fictional event for Grok
+  Bot Visual Bible. Repeats weekly.
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:gbvb-1-5-weekly-17@grok-bot-vb.example
+DTSTAMP:20261129T120000Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+RRULE:FREQ=WEEKLY;COUNT=26
+SUMMARY:Bakery closed
+DESCRIPTION:Day off. Fictional event for Grok Bot Visual Bible. Repeats we
+ ekly.
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:gbvb-1-5-weekly-bake@grok-bot-vb.example
+DTSTAMP:20261129T120000Z
+DTSTART;TZID=America/New_York:20261130T050000
+DTEND;TZID=America/New_York:20261130T063000
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;COUNT=130
+SUMMARY:Morning bake
+LOCATION:Bakery kitchen
+DESCRIPTION:Repeating event. Fictional event for Grok Bot Visual Bible. Re
+ peats weekly.
+END:VEVENT
+END:VCALENDAR

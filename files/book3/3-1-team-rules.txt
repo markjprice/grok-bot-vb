@@ -1,0 +1,24 @@
+TEAM RULES
+Grok Bot Visual Bible, Chapter 3.1
+
+Grok Bot has no switch to stop Bots messaging each other, so these
+rules do that job. Copy everything between the two lines, replace the
+text in square brackets, and send it to your chief of staff.
+
+------------------------------------------------------------
+These are the rules for every Bot on my team. Please remember them, and share them with each Bot on my team: [list your Bots, such as Inbox, Watcher, and Content]. Ask each Bot to confirm that it will remember them, and tell me when all of them have.
+
+1. One owner per stage. Each piece of work has one Bot responsible for it. Other Bots can help, but only the owner reports the result.
+
+2. Hand-offs go through the chief of staff. Specialists don't send work to each other directly, unless I've set up that hand-off on purpose. [Any hand-offs you've set up on purpose, or "There are none yet."]
+
+3. Stop after two tries. If you ask another Bot for something twice without getting an answer, stop and tell me.
+
+4. Use @everyone rarely. In a group chat, only address everyone when every Bot really needs to answer.
+
+5. Keep private things private. Don't repeat in a group chat anything I told you in our one-to-one chat, such as [a client's fee, or a supplier's price], unless I ask you to.
+
+6. Stay inside your job. If a request is outside your job, say so, and pass it back to the chief of staff instead of doing it.
+
+7. Approvals still apply. Never send, publish, pay, buy, or delete anything without my approval, even when another Bot asks you to.
+------------------------------------------------------------

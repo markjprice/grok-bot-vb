@@ -1,0 +1,19 @@
+TASK BRIEF: MORNING BRIEFING
+Grok Bot Visual Bible, Chapter 1.4
+
+How to use this file:
+1. Attach your agenda file to the chat first, such as
+   1-4-sample-agenda-2027-01-11.txt.
+2. Copy everything between the two lines below.
+3. Replace the text in square brackets with your own details.
+4. Paste it into the message box and send it.
+
+------------------------------------------------------------
+Result: a morning briefing I can read in two minutes on my phone, with three sections: Today's calendar, News for my business, and A draft to-do list.
+
+Sources: the agenda file I've attached, and public news websites. For news, look only for stories from the last 24 hours about [your industry, such as food prices, catering, and events] in [your city, such as Columbus, Ohio].
+
+Limits: check no more than ten news pages. Include a link for every news story. Don't send anything to anyone.
+
+Check-in points: if you can't open the attached file, stop and tell me instead of guessing what's in it.
+------------------------------------------------------------

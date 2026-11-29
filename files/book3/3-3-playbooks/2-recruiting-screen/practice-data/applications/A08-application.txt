@@ -1,0 +1,14 @@
+APPLICATION A08
+Part-time baker, weekend mornings
+Practice data for Grok Bot Visual Bible, Chapter 3.3. A fictional applicant.
+
+From: Abdul Rahman
+Received: Sun, Jan 10, 2027
+
+Hello,
+
+I've been a baker for six years: four years at a large supermarket bakery in Cincinnati and two years at a family bakery in Columbus, which I left in December when it was sold. I bake sourdough, rye, and enriched doughs every day.
+
+I'm available every Friday and Saturday, 5:00 AM to 11:00 AM. I don't have an Ohio certificate yet because my last one was from Kentucky, but I'll get the Ohio one in my first month. Lifting 50 lb bags is fine.
+
+Abdul
