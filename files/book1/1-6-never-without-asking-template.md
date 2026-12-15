@@ -10,7 +10,7 @@ You can have up to 20 Always ask rules, and each rule can be up to 1,000 charact
 
 These come from SpaceXSI's own guidance. Keep all six.
 
-| # | Action | Always ask rule to add | Added in Grok Bot? |
+| # | Action | Ask first rule to add | Added in Grok Bot? |
 |---|--------|------------------------|--------------------|
 | 1 | Sending messages or invitations | Always ask before sending any email, message, or invitation. | [ ] |
 | 2 | Publishing content | Always ask before publishing or posting anything. | [ ] |
@@ -29,7 +29,7 @@ Examples from this book:
 - Funmi: Always ask before contacting any supplier.
 - Marcus: Always ask before sharing any video file with anyone.
 
-| # | Action | Always ask rule to add | Added in Grok Bot? |
+| # | Action | Ask first rule to add | Added in Grok Bot? |
 |---|--------|------------------------|--------------------|
 | 7 | [your action] | Always ask before [your action]. | [ ] |
 | 8 | [your action] | Always ask before [your action]. | [ ] |
@@ -40,7 +40,7 @@ Examples from this book:
 
 Chapter 3.3 lists decisions that must stay with you. Add any that apply to your work when you reach that chapter.
 
-| # | Decision | Always ask rule to add | Added in Grok Bot? |
+| # | Decision | Ask first rule to add | Added in Grok Bot? |
 |---|----------|------------------------|--------------------|
 | 11 | Hiring, rejecting, or disciplining someone | Always ask before contacting, rejecting, or inviting any job applicant. | [ ] |
 | 12 | Refunds, discounts, and credit | Always ask before offering any refund, discount, or credit. | [ ] |
@@ -51,9 +51,9 @@ Chapter 3.3 lists decisions that must stay with you. Add any that apply to your 
 
 ## Before you finish
 
-- [ ] Auto-review is turned on.
-- [ ] Every rule above is listed under Always ask in Custom rules.
-- [ ] There are no Allow without asking rules that you didn't mean to add.
-- [ ] You tested one rule with the "Test event, please delete" calendar event, chose Deny, and no event was created.
+- [ ] **Auto-review** is turned on.
+- [ ] Every rule above is listed under **Ask first** in **Custom rules**.
+- [ ] There are no **Never ask** rules that you didn't mean to add.
+- [ ] You tested one rule with the "Test event, please delete" calendar event, chose **Deny**, and no event was created.
 
 Date checked: ____________________
